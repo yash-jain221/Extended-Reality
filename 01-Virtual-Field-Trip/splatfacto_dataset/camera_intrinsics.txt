@@ -1,0 +1,37 @@
+# Camera Intrinsics Template
+# Fill in these values from your camera's specifications or from EXIF data
+# These values will be automatically populated by COLMAP during processing
+# but you can manually adjust them if needed
+
+# Focal lengths (in pixels)
+fl_x: 1000.0    # Horizontal focal length
+fl_y: 1000.0    # Vertical focal length
+
+# Principal point (optical center in pixels)
+cx: 960.0       # Horizontal principal point
+cy: 540.0       # Vertical principal point
+
+# Image resolution
+w: 1920         # Image width in pixels
+h: 1080         # Image height in pixels
+
+# Distortion coefficients (k1, k2, p1, p2, k3)
+# Leave as zeros if no distortion correction needed
+distortion_model: OPENCV
+k1: 0.0
+k2: 0.0
+p1: 0.0
+p2: 0.0
+k3: 0.0
+
+# Camera model
+# Supported: PINHOLE, OPENCV, OPENCV_FISHEYE, FULL_OPENCV
+camera_model: OPENCV
+
+# Notes
+# For typical smartphone cameras:
+#   fl_x ~ fl_y ~ 1000-1500 pixels (depending on sensor size)
+#   cx ~ w/2, cy ~ h/2 (approximately)
+#
+# These values are automatically extracted by COLMAP and written to transforms.json
+# Manual editing is only necessary if COLMAP fails or you want to override values

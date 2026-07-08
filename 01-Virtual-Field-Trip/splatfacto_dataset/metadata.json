@@ -1,0 +1,50 @@
+{
+  "dataset_name": "Statue and Outdoor Scene - Splatfacto",
+  "created": "2025-04-04",
+  "image_count": 167,
+  "source": "XR/3D Project/Pictures/",
+  "scene_description": "Multi-view capture of statue with outdoor background and scene context",
+  "acquisition_method": "Mobile device camera capture",
+  "recommended_model": "splatfacto",
+  "alternative_models": [
+    "nerfacto",
+    "tensorf",
+    "instant-ngp"
+  ],
+  "dataset_quality": {
+    "image_overlap": "high",
+    "lighting_variation": "moderate to high (outdoor)",
+    "static_subject": true,
+    "dynamic_elements": "outdoor scene elements"
+  },
+  "training_recommendations": {
+    "estimated_training_time_gpu": "2-8 hours",
+    "estimated_training_time_high_end": "30-60 minutes",
+    "minimum_gpu_vram": "6GB",
+    "recommended_gpu_vram": "12GB+",
+    "batch_size": "4096-8192",
+    "num_rays_per_batch": "4096"
+  },
+  "processing_pipeline": {
+    "step_1": "COLMAP feature extraction and matching",
+    "step_2": "Sparse 3D reconstruction",
+    "step_3": "Convert to nerfstudio format (transforms.json)",
+    "step_4": "Train Gaussian Splatting model",
+    "step_5": "Export and visualize results"
+  },
+  "directory_structure": {
+    "raw": "Original 167 JPG images",
+    "colmap": "COLMAP intermediate files and database",
+    "sparse": "COLMAP sparse reconstruction output",
+    "transforms.json": "Camera poses and intrinsics (generated after processing)",
+    "camera_config.json": "Camera calibration template",
+    "metadata.json": "This file"
+  },
+  "next_steps": [
+    "Ensure nerfstudio is installed: pip install nerfstudio",
+    "Run: python setup_dataset.py",
+    "Monitor progress - COLMAP processing may take 10-30 minutes",
+    "Once complete, run: ns-train splatfacto --data .",
+    "View results with: ns-viewer"
+  ]
+}

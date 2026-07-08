@@ -1,0 +1,40 @@
+# C++ / Visual Studio / CMake (anaglyph)
+x64/
+Debug/
+Release/
+build/
+.vs/
+*.exe
+*.pdb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Unity / Unreal (heavy projects live elsewhere)
+Library/
+Temp/
+Obj/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Big models / datasets / archives (kept out; see reports + demos)
+*.zip
+*.blend
+*.blend1
+*.fbx
+hand_landmarker.task
+texturedMesh.obj
+
+# Large raw video (GIF previews are committed instead)
+*.mp4
+*.mov
+*.avi
+
+# OS
+.DS_Store
+__MACOSX/
+Thumbs.db
